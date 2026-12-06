@@ -1,17 +1,17 @@
 {
   "username": "musaJawad004",
-  "generated_at": "2026-12-05T07:37:38Z",
+  "generated_at": "2026-12-06T07:24:44Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 3916,
-  "active_days": 304,
+  "total_contributions": 3869,
+  "active_days": 299,
   "avg_per_active_day": 12.9,
   "current_streak": {
-    "length": 5,
+    "length": 6,
     "start": "2026-11-30",
-    "end": "2026-12-04"
+    "end": "2026-12-05"
   },
   "longest_streak": {
     "length": 62,
@@ -24,12 +24,8 @@
   },
   "monthly": [
     {
-      "month": "2025-11",
-      "total": 0
-    },
-    {
       "month": "2025-12",
-      "total": 251
+      "total": 201
     },
     {
       "month": "2026-01",
@@ -77,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 23
+      "total": 26
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 12
-    },
-    {
-      "date": "2025-12-02",
-      "count": 16
-    },
-    {
-      "date": "2025-12-03",
-      "count": 4
-    },
-    {
-      "date": "2025-12-04",
-      "count": 14
-    },
-    {
-      "date": "2025-12-05",
-      "count": 1
-    },
-    {
-      "date": "2025-12-06",
-      "count": 3
-    },
     {
       "date": "2025-12-07",
       "count": 0
@@ -1563,6 +1531,10 @@
     },
     {
       "date": "2026-12-05",
+      "count": 3
+    },
+    {
+      "date": "2026-12-06",
       "count": 0
     }
   ]
